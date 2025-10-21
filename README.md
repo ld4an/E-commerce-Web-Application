@@ -298,8 +298,11 @@ Below is a list of the main endpoints grouped by functionality.
 ## 🔐 Authentication Flow
 
 1.**User registers or logs in**
+
 2.**Backend returns a JWT token.**
+
 3.**Frontend stores token in localStorage.**
+
 4.**Backend validates the JWT and grants access.**
 
 ---
